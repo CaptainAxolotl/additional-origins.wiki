@@ -1,5 +1,3 @@
-# Updates:
-
 **2/17/2021 5:30 p.m. PST** 
 
 -Blazeborn: passive with other blaze but aggros other blaze if it initiates combat
