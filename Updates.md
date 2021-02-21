@@ -14,17 +14,17 @@
 
 -Added Strayborn origin by @Joe
 
-**2/19/2021 4:20 p.m PST**
+**2/19/2021 4:20 p.m. PST**
 
 -Wither Skeleton: Skeletons are passive towards you
 
 -Grammar and naming tweaks to various origins
 
-**2/19/2021 4:30 p.m PST**
+**2/19/2021 4:30 p.m. PST**
 
 -Axolotl/Merling: added conduit_power_on_land power which allows players to be affected by conduits while not touching water or rain
 
-**2/20/2021 12:00 a.m PST**
+**2/20/2021 12:00 a.m. PST**
 
 -Axolotl: is now a carnivore
 
@@ -34,16 +34,20 @@
 
 -Strayborn: Need for Cold is now extended to all snowy biomes
 
-**2/20/2021 2:50 a.m PST**
+**2/20/2021 2:50 a.m. PST**
 
 -Creepling: added Ailurophobia description
 
-**2/20/2021 3:20 a.m PST**
+**2/20/2021 3:20 a.m. PST**
 
 -Creepling: renamed Ailurophobia to Felinophobia, description wording changes, now afraid of ocelots
 
-**2/20/2021 6:10 p.m PST**
+**2/20/2021 6:10 p.m. PST**
 
 -Phantom: added featherweight power
 
 -Merling: adjusted impact from 3 to 2 to account for the Hold Breath and Aquatic Agriculture powers
+
+**2/21/2021 2:10 p.m. PST**
+
+-Wither Skeleton: added extra reach power, wither power cooldown buffed. Thanks @Ark7ik !
