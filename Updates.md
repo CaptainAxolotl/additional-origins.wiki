@@ -41,3 +41,9 @@
 **2/20/2021 3:20 a.m PST**
 
 -Creepling: renamed Ailurophobia to Felinophobia, description wording changes, now afraid of ocelots
+
+**2/20/2021 6:10 p.m PST**
+
+-Phantom: added featherweight power
+
+-Merling: adjusted impact from 3 to 2 to account for the Hold Breath and Aquatic Agriculture powers
