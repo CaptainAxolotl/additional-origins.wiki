@@ -57,3 +57,9 @@
 -Wither Skeleton: fixed skeleton passiveness
 
 -Added Bovine (cow) origin
+
+**2/22/2021 2:10 p.m. PST**
+
+-Bovine/Ovine: added Large Appetite power
+
+-Added Porcine origin
