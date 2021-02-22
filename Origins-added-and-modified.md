@@ -83,8 +83,8 @@
 
 **Porcine (pig):**
 
-        +   Iron Gut: You are immune to food poisoning.
-        -   Large Appetite: You exhaust much quicker than others, thus requiring you to eat more.
+    +   Iron Gut: You are immune to food poisoning.
+    -   Large Appetite: You exhaust much quicker than others, thus requiring you to eat more.
 	+   Scatter: When taking significant damage, adrenaline kicks in, giving you a 10 second speed boost. 
 
 # Modified Origins from the Origins Mod:
