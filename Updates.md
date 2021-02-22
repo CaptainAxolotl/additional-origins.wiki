@@ -51,3 +51,9 @@
 **2/21/2021 2:10 p.m. PST**
 
 -Wither Skeleton: added extra reach power, wither power cooldown buffed. Thanks @Ark7ik !
+
+**2/22/2021 1:30 a.m. PST**
+
+-Wither Skeleton: fixed skeleton passiveness
+
+-Added Bovine (cow) origin
