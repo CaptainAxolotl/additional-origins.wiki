@@ -63,3 +63,5 @@
 -Bovine/Ovine: added Large Appetite power
 
 -Added Porcine origin
+
+-Wither Skeleton: wither cooldown lowered
