@@ -69,3 +69,5 @@
 **2/23/2021 1:50 a.m. PST**
 
 -Elytrian: Flight power activation moved from sprint to primary key: default - G
+
+-Added only-edited-origins datapack option
