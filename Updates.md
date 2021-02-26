@@ -71,3 +71,9 @@
 -Elytrian: Flight power activation moved from sprint to primary key: default - G
 
 -Added only-edited-origins datapack option
+
+**2/26/2021 1:10 p.m. PST**
+
+-Axolotl: Added fragile, small_axolotl, and mighty hunter powers. Thanks @ForbiddenDay the Slime Dragon !
+
+-Additional Origins now requires Extra Origins to work properly
